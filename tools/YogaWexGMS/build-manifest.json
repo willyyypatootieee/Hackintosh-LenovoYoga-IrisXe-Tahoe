@@ -1,0 +1,5 @@
+{
+  "source_sha256": "bf438fef5698c29a6f803c0d9682a38ab312900189fc3e78806f10e2e5261349",
+  "binary_sha256": "6fd669cfe2abc0dd2fce3fd38a8c43dc5f75d3ae97b8e4509a3bb79dca5b3daa",
+  "compiler": "clang version 23.1.7"
+}
